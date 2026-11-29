@@ -26,7 +26,7 @@ export const site = {
 		facebook: 'https://www.facebook.com/profile.php?id=61595842513397', // trang Facebook của Origo
 		tiktok: 'https://www.tiktok.com/@origo.transfer', // kênh TikTok của Origo
 		tiktokHandle: '@origo.transfer',
-		hotline: '0325 392 290',
+		hotline: '0889 535 800',
 		zaloQr: '/images/zalo-qr.png', // mã QR Zalo, chỉ hiện trên máy tính
 		whatsapp: '',
 		telegram: '',
