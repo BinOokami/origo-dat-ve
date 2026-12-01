@@ -60,7 +60,7 @@ export type RouteId = (typeof routes)[number]['id'];
 // map = chuỗi tìm trên Google Maps hoặc link Google Maps (bắt đầu bằng http). ready = false: thẻ vẫn hiện (để thấy chỗ trống) nhưng không có trong form đặt vé.
 export const stops = [
 	{ id: 'khach-san', beachKm: null as number | null, centerKm: null as number | null, image: '/images/diem-khach-san.webp', map: '', ready: true }, // trả tại khách sạn của khách: không có địa chỉ cố định, không có bản đồ; TODO: ảnh khách sạn thật
-	{ id: 'van-phong-origo', beachKm: null as number | null, centerKm: null as number | null, image: '/images/diem-van-phong.webp', map: 'https://maps.app.goo.gl/ix8Kyvup3xgpreao9', ready: true }, // TODO: ảnh thật; số km chưa có nên không hiện
+	{ id: 'van-phong-origo', beachKm: null as number | null, centerKm: null as number | null, image: '/images/diem-van-phong.webp', map: 'https://maps.app.goo.gl/FisWWQDLhjHL8mZV7', ready: true }, // TODO: ảnh thật; số km chưa có nên không hiện
 	{ id: 'stop-3', beachKm: null as number | null, centerKm: null as number | null, image: u('1570125909232-eb263c188f7e', 800), map: '', ready: false }, // TODO: điểm thứ 3 chưa có thông tin
 ];
 export type StopId = (typeof stops)[number]['id'];

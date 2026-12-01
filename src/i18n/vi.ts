@@ -74,7 +74,7 @@ export const vi = {
 	stopInfo: {
 		'van-phong-origo': {
 			name: 'Văn phòng Origo',
-			address: 'K98 Đ. Trần Nhật Duật Nối Dài, P. Nha Trang, Khánh Hòa',
+			address: '10 Ng. Lê Minh Hải, P. Nha Trang, Khánh Hòa 67000, Việt Nam',
 			desc: 'Điểm trả tại văn phòng Origo ở Nha Trang.',
 		},
 		'khach-san': {

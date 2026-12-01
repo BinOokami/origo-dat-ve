@@ -31,7 +31,7 @@ Origo sells shuttle tickets from Cam Ranh Airport to Nha Trang city centre. You 
 ## Drop-off points in Nha Trang
 
 - **At your hotel:** we take you straight there, our staff ask for the hotel name after you book.
-- **Origo office:** K98 Đ. Trần Nhật Duật Nối Dài, P. Nha Trang, Khánh Hòa.
+- **Origo office:** 10 Ng. Lê Minh Hải, P. Nha Trang, Khánh Hòa 67000, Việt Nam.
 
 
 

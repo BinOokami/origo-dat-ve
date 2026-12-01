@@ -71,7 +71,7 @@ export const en: Dict = {
 	stopInfo: {
 		'van-phong-origo': {
 			name: 'Origo Office',
-			address: 'K98 Đ. Trần Nhật Duật Nối Dài, P. Nha Trang, Khánh Hòa',
+			address: '10 Ng. Lê Minh Hải, P. Nha Trang, Khánh Hòa 67000, Việt Nam',
 			desc: 'Drop-off at the Origo office in Nha Trang.',
 		},
 		'khach-san': {
