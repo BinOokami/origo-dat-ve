@@ -115,7 +115,7 @@ export const en: Dict = {
 		people: 'Passengers',
 		currency: 'VND',
 		estimate: 'Estimated total',
-		priceTiers: 'The more you book, the cheaper it gets.',
+		priceTiers: 'Economy shuttle ticket, one flat price for every passenger.',
 		estimateMore: 'Contact',
 		peopleErr: 'Enter a number of passengers from 1 to 50.',
 		peopleOver: 'Groups over 50, please contact Origo directly to arrange vehicles.',

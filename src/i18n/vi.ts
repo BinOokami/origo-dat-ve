@@ -118,7 +118,7 @@ export const vi = {
 		people: 'Số người',
 		currency: 'VNĐ',
 		estimate: 'Tạm tính',
-		priceTiers: 'Càng đặt nhiều, giá càng rẻ.',
+		priceTiers: 'Vé xe tiết kiệm, cùng một mức giá cho mọi hành khách.',
 		estimateMore: 'Liên hệ',
 		peopleErr: 'Nhập số người từ 1 đến 50.',
 		peopleOver: 'Nhóm quá 50 người, liên hệ trực tiếp Origo để xếp xe.',

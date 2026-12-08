@@ -1,6 +1,6 @@
 ---
-title: 'Origo mở bán vé xe sân bay Cam Ranh – Nha Trang từ 90.000đ'
-description: 'Origo bắt đầu nhận đặt vé xe sân bay Cam Ranh – trung tâm Nha Trang, chỉ từ 90.000đ mỗi người, có xe sau 30 phút kể từ lúc hạ cánh.'
+title: 'Origo mở bán vé xe sân bay Cam Ranh – Nha Trang từ 75.000đ'
+description: 'Origo bắt đầu nhận đặt vé xe sân bay Cam Ranh – trung tâm Nha Trang, chỉ từ 75.000đ mỗi người, có xe sau 30 phút kể từ lúc hạ cánh.'
 lang: vi
 category: news
 date: 2026-11-07
@@ -19,7 +19,7 @@ reviewed: false
 
 ## Những điểm chính
 
-- **Giá vé:** chỉ từ <strong class="price-hl">90.000đ</strong> mỗi người, một mức giá duy nhất, không chọn loại xe.
+- **Giá vé:** chỉ từ <strong class="price-hl">75.000đ</strong> mỗi người, một mức giá duy nhất, không chọn loại xe.
 - **Một chiều:** sân bay Cam Ranh → Nha Trang.
 - **Có xe nhanh:** xe sẵn sàng sau 30 phút kể từ lúc máy bay hạ cánh.
 - **Điểm trả rõ ràng:** trả tận khách sạn của bạn, hoặc tại Văn phòng Origo (10 Ng. Lê Minh Hải, P. Nha Trang, Khánh Hòa 67000, Việt Nam).

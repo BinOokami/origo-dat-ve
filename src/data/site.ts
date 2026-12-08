@@ -38,14 +38,11 @@ export const site = {
 };
 
 // Giá vé "chỉ từ", tính theo người, mỗi chiều (VND). Hiển thị nổi bật ở mọi nơi qua hàm hl() trong src/i18n/index.ts.
-export const ticketPrice = 90000;
+export const ticketPrice = 75000;
 
-// Bảng giá theo số người trong một đơn: từ `min` người trở lên thì mỗi người trả `price` (VND). Phải khớp PRICE_TIERS trong Apps Script (Code.gs).
+// Vé xe tiết kiệm: một mức giá cố định cho mọi số người (không còn bậc giảm theo số người). Phải khớp PRICE_TIERS trong Apps Script (Code.gs).
 export const priceTiers = [
-	{ min: 1, price: 90000 },
-	{ min: 2, price: 80000 },
-	{ min: 3, price: 70000 },
-	{ min: 4, price: 65000 },
+	{ min: 1, price: 75000 },
 ];
 export const priceFor = (n: number) => priceTiers.reduce((p, t) => (n >= t.min ? t.price : p), priceTiers[0].price);
 export const totalFor = (n: number) => n * priceFor(n);
